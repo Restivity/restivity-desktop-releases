@@ -16,10 +16,9 @@ Download the latest release from the Releases tab:
 - **macOS (Intel)**: `Restivity-<version>-mac-x64.dmg`
 - **Windows (x64)**: `Restivity-<version>-win-x64.exe`
 
-Until the app is signed with an Apple Developer ID, macOS Gatekeeper shows «Restivity cannot be
-opened»: open System Settings → Privacy & Security and choose **Open Anyway** at the bottom.
-Windows SmartScreen may warn on the first run of an unsigned installer: choose «More info» → «Run
-anyway».
+The macOS app is signed with an Apple Developer ID and notarized by Apple: it opens without a
+warning. The Windows installer is not signed yet, so SmartScreen may warn on its first run: choose
+«More info» → «Run anyway».
 
 ## Updates
 
